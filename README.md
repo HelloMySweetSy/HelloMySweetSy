@@ -17,13 +17,13 @@
 <!-- XCPC-TRAINING-STATS:START -->
 | 累计 AC | 近 30 天 AC | 近 7 天 AC | 当前连击 | 最长连击 |
 | ---: | ---: | ---: | ---: | ---: |
-| 230 | 52 | 16 | 6 天 | 11 天 |
+| 231 | 53 | 17 | 7 天 | 11 天 |
 
 ### 近 30 天难度分布
 
 | 统一 Rating | AC 数 |
 | --- | ---: |
-| 1800-1999 | 20 |
+| 1800-1999 | 21 |
 | 2000-2199 | 18 |
 | 2200-2399 | 3 |
 | 2400-2599 | 2 |
@@ -36,9 +36,9 @@
 | data structures | 19 | 1963 |
 | greedy | 17 | 1950 |
 | math | 14 | 1967 |
-| dfs and similar | 12 | 2050 |
+| dfs and similar | 13 | 2038 |
 | implementation | 11 | 1960 |
-| trees | 10 | 2040 |
+| trees | 11 | 2027 |
 | binary search | 9 | 1957 |
 <!-- XCPC-TRAINING-STATS:END -->
 
