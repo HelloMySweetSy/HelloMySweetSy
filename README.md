@@ -17,15 +17,15 @@
 <!-- XCPC-TRAINING-STATS:START -->
 | 累计 AC | 近 30 天 AC | 近 7 天 AC | 当前连击 | 最长连击 |
 | ---: | ---: | ---: | ---: | ---: |
-| 233 | 54 | 17 | 8 天 | 11 天 |
+| 236 | 56 | 16 | 10 天 | 11 天 |
 
 ### 近 30 天难度分布
 
 | 统一 Rating | AC 数 |
 | --- | ---: |
 | 1600-1799 | 1 |
-| 1800-1999 | 21 |
-| 2000-2199 | 18 |
+| 1800-1999 | 20 |
+| 2000-2199 | 21 |
 | 2200-2399 | 3 |
 | 2400-2599 | 2 |
 
@@ -33,14 +33,14 @@
 
 | 标签 | AC 数 | 平均 Rating |
 | --- | ---: | ---: |
-| dp | 20 | 2042 |
-| data structures | 18 | 1953 |
-| greedy | 16 | 1936 |
-| math | 14 | 1967 |
-| dfs and similar | 12 | 2033 |
-| trees | 12 | 1992 |
-| implementation | 10 | 1944 |
+| dp | 20 | 2053 |
+| data structures | 19 | 1956 |
+| greedy | 18 | 1954 |
+| math | 15 | 1977 |
+| trees | 13 | 2000 |
+| dfs and similar | 12 | 2050 |
 | brute force | 9 | 1963 |
+| implementation | 9 | 1950 |
 <!-- XCPC-TRAINING-STATS:END -->
 
 <sub>数据来自 Codeforces 与 AtCoder，由 <a href="https://github.com/lihaoze123/xcpc-workstation">XCPC Workstation</a> 和 <a href="https://github.com/lihaoze123/xcpc-plugin-profile-card">profile-card</a> 每天更新。</sub>
