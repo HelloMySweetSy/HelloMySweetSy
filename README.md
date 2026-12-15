@@ -17,7 +17,7 @@
 <!-- XCPC-TRAINING-STATS:START -->
 | 累计 AC | 近 30 天 AC | 近 7 天 AC | 当前连击 | 最长连击 |
 | ---: | ---: | ---: | ---: | ---: |
-| 246 | 66 | 9 | 3 天 | 12 天 |
+| 254 | 74 | 14 | 5 天 | 12 天 |
 
 ### 近 30 天难度分布
 
@@ -33,14 +33,14 @@
 
 | 标签 | AC 数 | 平均 Rating |
 | --- | ---: | ---: |
+| math | 23 | 2000 |
 | dp | 22 | 2062 |
-| data structures | 20 | 1971 |
-| greedy | 20 | 1967 |
-| math | 18 | 2000 |
+| data structures | 21 | 1971 |
+| greedy | 21 | 1967 |
 | trees | 13 | 2000 |
 | binary search | 12 | 2020 |
 | dfs and similar | 12 | 2050 |
-| brute force | 10 | 1989 |
+| implementation | 12 | 1956 |
 <!-- XCPC-TRAINING-STATS:END -->
 
 <sub>数据来自 Codeforces 与 AtCoder，由 <a href="https://github.com/lihaoze123/xcpc-workstation">XCPC Workstation</a> 和 <a href="https://github.com/lihaoze123/xcpc-plugin-profile-card">profile-card</a> 每天更新。</sub>
